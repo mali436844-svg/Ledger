@@ -1,0 +1,3 @@
+# Set NEXT_PUBLIC_ADSENSE_CLIENT_ID=ca-pub-XXXXXXXXXXXXXXXX in your environment
+# to automatically generate your live ads.txt entry during build.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
